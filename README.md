@@ -1,13 +1,13 @@
-# Seros — product repository
+# Seros — Engineering Specification & ADR Repository
 
-This repository is the specification of a paused Seros product: a service designed to turn
-what a team already said in chat into confirmed, owned, dated tasks in the tracker the team
-already used.
+[![Status](https://img.shields.io/badge/Status-Specification_Only_%2F_Paused-132a50?style=for-the-badge&labelColor=1b3b6f&color=7a5b20)](https://seros.dev/work)
+[![Architecture](https://img.shields.io/badge/ADR_Count-5_Decisions-132a50?style=for-the-badge&labelColor=1b3b6f&color=5e7f96)](docs/adr/)
+[![Consulting Practice](https://img.shields.io/badge/Consulting-seros.dev-132a50?style=for-the-badge&labelColor=1b3b6f&color=c9a646)](https://seros.dev)
 
+This repository contains the architectural specification, Architecture Decision Records (ADRs), data models, security controls, and operational runbooks for an agentic task-detection system designed to convert team chat into confirmed tracker items.
 **Status: specified; the implementation is paused.** This repository is the specification.
-The application itself lives in [Seros-LLC/app](https://github.com/Seros-LLC/app), built
-against the brief in [docs/IMPLEMENTATION-BRIEF.md](docs/IMPLEMENTATION-BRIEF.md). Seros,
-LLC is now an [AI and agentic consulting firm](https://seros.dev) and this product is not
+The application was built against the brief in [docs/IMPLEMENTATION-BRIEF.md](docs/IMPLEMENTATION-BRIEF.md).
+Seros, LLC is now an [AI and agentic consulting firm](https://seros.dev) and this product is not
 deployed or sold — see [COMPANY.md](COMPANY.md). The specification is published because the
 engineering reasoning in it stands on its own.
 
@@ -120,13 +120,11 @@ referenced by repository name or absolute URL rather than by relative link, beca
 relative link across repository boundaries breaks the moment this repository is cloned on
 its own.
 
-## Running the application
+## Running the verification
 
-The application has its own setup, configuration and test instructions in the
-[Seros-LLC/app README](https://github.com/Seros-LLC/app#readme). The only thing to run in
-this repository is the documentation check in
+The application implementation has been paused and retired. The verification to run in
+this repository is the documentation and specification check in
 [.github/workflows/docs-checks.yml](.github/workflows/docs-checks.yml).
-
 ## Assumptions in this repository
 
 Every document here marks its assumptions. The repository-wide ones:
