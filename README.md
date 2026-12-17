@@ -1,15 +1,12 @@
 # Seros — Engineering Specification & ADR Repository
 
-[![Status](https://img.shields.io/badge/Status-Specification_Only_%2F_Paused-132a50?style=for-the-badge&labelColor=1b3b6f&color=7a5b20)](https://seros.dev/work)
-[![Architecture](https://img.shields.io/badge/ADR_Count-5_Decisions-132a50?style=for-the-badge&labelColor=1b3b6f&color=5e7f96)](docs/adr/)
-[![Consulting Practice](https://img.shields.io/badge/Consulting-seros.dev-132a50?style=for-the-badge&labelColor=1b3b6f&color=c9a646)](https://seros.dev)
+[![Status](https://img.shields.io/badge/Status-Specification_Only_%2F_Paused-845a1b?style=for-the-badge&labelColor=14223b)](https://seros.dev/work)
+[![Architecture](https://img.shields.io/badge/ADR_Count-5_Decisions-1b3b6f?style=for-the-badge&labelColor=14223b)](docs/adr/)
+[![Consulting Practice](https://img.shields.io/badge/Consulting-seros.dev-1b3b6f?style=for-the-badge&labelColor=14223b)](https://seros.dev)
 
-This repository contains the architectural specification, Architecture Decision Records (ADRs), data models, security controls, and operational runbooks for an agentic task-detection system designed to convert team chat into confirmed tracker items.
-**Status: specified; the implementation is paused.** This repository is the specification.
-The application was built against the brief in [docs/IMPLEMENTATION-BRIEF.md](docs/IMPLEMENTATION-BRIEF.md).
-Seros, LLC is now an [AI and agentic consulting firm](https://seros.dev) and this product is not
-deployed or sold — see [COMPANY.md](COMPANY.md). The specification is published because the
-engineering reasoning in it stands on its own.
+This repository is the architectural specification, Architecture Decision Records (ADRs), data models, security controls and operational runbooks for a paused in-house Slack-to-tracker product. **Status: specified; the implementation is paused and retired.** This repository is the specification, not SerosOS.
+
+The application was built against the brief in [docs/IMPLEMENTATION-BRIEF.md](docs/IMPLEMENTATION-BRIEF.md). Seros, LLC is an [AI and agentic consulting firm](https://seros.dev) in Georgia, USA. This product is not deployed or sold — see [COMPANY.md](COMPANY.md). SerosOS is retired (16 December 2026). The specification stays published because the engineering reasoning stands on its own.
 
 The language question is settled: [ADR 0005](docs/adr/0005-language-and-runtime-typescript.md)
 records TypeScript on Node and supersedes [ADR 0003](docs/adr/0003-language-and-runtime.md),
